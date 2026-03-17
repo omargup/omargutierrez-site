@@ -1,13 +1,19 @@
+import Image from "next/image";
 import { profile } from "@/data/profile";
 
 export default function Hero() {
   return (
     <section className="flex min-h-screen flex-col items-center justify-center px-6">
       {/* Photo */}
-      <div className="h-28 w-28 overflow-hidden rounded-full bg-surface md:h-36 md:w-36" role="img" aria-label="Omar Gutiérrez portrait">
-        <div className="flex h-full w-full items-center justify-center text-4xl font-bold text-text-muted" aria-hidden="true">
-          OG
-        </div>
+      <div className="h-44 w-44 overflow-hidden rounded-full bg-surface md:h-52 md:w-52">
+        <Image
+          src="/omar-gutierrez.png"
+          alt="Omar Gutiérrez portrait"
+          width={208}
+          height={208}
+          className="h-full w-full object-cover"
+          priority
+        />
       </div>
 
       {/* Name */}
