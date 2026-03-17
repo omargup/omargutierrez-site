@@ -38,7 +38,7 @@ export default function Navbar() {
     <nav className="fixed top-0 z-50 w-full border-b border-border bg-white/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-4">
         <a href="#" className="text-lg font-bold text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-400 rounded-sm" aria-label="Omar Gutiérrez — Back to top">
-          OG
+          <span className="text-text-muted font-normal">/</span>omar-gutierrez
         </a>
 
         {/* Desktop */}
