@@ -21,44 +21,15 @@ export default function Hero() {
         {profile.name}
       </h1>
 
-      {/* Tagline */}
-      <p className="mt-5 max-w-md text-center text-lg leading-relaxed text-text-secondary">
+      {/* Role */}
+      <p className="mt-5 text-center text-lg text-text-secondary">
         {profile.role}
       </p>
 
-      {/* Links */}
-      <div className="mt-8 flex flex-wrap justify-center gap-6">
-        <a
-          href={profile.github}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-sm font-medium text-text-muted rounded-sm transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-400"
-        >
-          GitHub
-        </a>
-        <a
-          href={profile.scholar}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-sm font-medium text-text-muted rounded-sm transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-400"
-        >
-          Google Scholar
-        </a>
-        <a
-          href={profile.linkedin}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-sm font-medium text-text-muted rounded-sm transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-400"
-        >
-          LinkedIn
-        </a>
-        <a
-          href={`mailto:${profile.email}`}
-          className="text-sm font-medium text-text-muted rounded-sm transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-400"
-        >
-          Email
-        </a>
-      </div>
+      {/* Bio */}
+      <p className="mt-3 max-w-xl text-center text-base leading-relaxed text-text-muted">
+        {profile.bio}
+      </p>
     </section>
   );
 }
